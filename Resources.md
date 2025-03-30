@@ -8,6 +8,7 @@
 ### Tutorials
 * Brackeys Godot "intro" - https://www.youtube.com/watch?v=LOhfqjmasi0
 * Brackeys Godot GDScript "intro" - https://www.youtube.com/watch?v=e1zJS31tr88
+* Brackeys Godot 3D tutorial - https://www.youtube.com/watch?v=ke5KpqcoiIU
 * Godot learn sidene
 * https://docs.godotengine.org/en/stable/getting_started/introduction/index.html
 * https://docs.godotengine.org/en/stable/getting_started/step_by_step/index.html
