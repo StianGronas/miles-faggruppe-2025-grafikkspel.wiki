@@ -1,4 +1,24 @@
 # Jetpack Joyride
 
-Du kan laste ned/prøve spelet her: [Google Play](https://play.google.com/store/apps/details?id=com.halfbrick.jetpackjoyride) | [App Store](https://apps.apple.com/us/app/jetpack-joyride/id457446957) | [Web](https://poki.com/en/g/jetpack-joyride)
+You can download the game here: [Google Play](https://play.google.com/store/apps/details?id=com.halfbrick.jetpackjoyride) | [App Store](https://apps.apple.com/us/app/jetpack-joyride/id457446957) | [Web](https://poki.com/en/g/jetpack-joyride)
 
+See presentation here: 
+
+20 Games challenge page: https://20_games_challenge.gitlab.io/games/jetpack/
+
+## Resources
+- 2D Textures: https://kenney.nl/assets/category:2D?sort=update
+  - https://kenney.nl/assets/pixel-platformer
+  - https://kenney.nl/assets/pixel-platformer-industrial-expansion
+- 3D Models: https://kenney.nl/assets/category:3D?sort=update
+  - https://kenney.nl/assets/conveyor-kit
+- How to use Kenney assets: https://kenney.nl/knowledge-base
+
+## Goal 1
+- StaticBody: https://docs.godotengine.org/en/stable/tutorials/physics/physics_introduction.html#staticbody2d
+
+## Goal 2
+
+## Goal 3
+
+## Goal 4
