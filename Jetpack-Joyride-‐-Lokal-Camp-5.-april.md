@@ -2,7 +2,7 @@
 
 You can download the game here: [Google Play](https://play.google.com/store/apps/details?id=com.halfbrick.jetpackjoyride) | [App Store](https://apps.apple.com/us/app/jetpack-joyride/id457446957) | [Web](https://poki.com/en/g/jetpack-joyride)
 
-See presentation here: 
+See presentation here: https://docs.google.com/presentation/d/1d3KlDNtLmNxxMXaf7qKmVlbFDCseY96xcxPqN1iOOD4
 
 20 Games challenge page: https://20_games_challenge.gitlab.io/games/jetpack/
 
