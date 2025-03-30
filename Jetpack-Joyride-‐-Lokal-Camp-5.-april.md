@@ -22,5 +22,6 @@ See presentation here: https://docs.google.com/presentation/d/1d3KlDNtLmNxxMXaf7
 - CharacterBody: https://docs.godotengine.org/en/stable/tutorials/physics/physics_introduction.html#characterbody2d
 
 ## Goal 3
+- Area: https://docs.godotengine.org/en/stable/tutorials/physics/physics_introduction.html#area2d
 
 ## Goal 4
