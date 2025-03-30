@@ -13,6 +13,7 @@ See presentation here: https://docs.google.com/presentation/d/1d3KlDNtLmNxxMXaf7
 - 3D Models: https://kenney.nl/assets/category:3D?sort=update
   - https://kenney.nl/assets/conveyor-kit
 - How to use Kenney assets: https://kenney.nl/knowledge-base
+- See more on wiki page: https://github.com/StianGronas/miles-faggruppe-2025-grafikkspel/wiki/Resources
 
 ## Goal 1
 - StaticBody: https://docs.godotengine.org/en/stable/tutorials/physics/physics_introduction.html#staticbody2d
