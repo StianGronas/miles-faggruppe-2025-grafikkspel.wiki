@@ -18,6 +18,7 @@ See presentation here:
 - StaticBody: https://docs.godotengine.org/en/stable/tutorials/physics/physics_introduction.html#staticbody2d
 
 ## Goal 2
+- CharacterBody: https://docs.godotengine.org/en/stable/tutorials/physics/physics_introduction.html#characterbody2d
 
 ## Goal 3
 
