@@ -20,8 +20,19 @@ See presentation here: https://docs.google.com/presentation/d/1d3KlDNtLmNxxMXaf7
 
 ## Goal 2
 - CharacterBody: https://docs.godotengine.org/en/stable/tutorials/physics/physics_introduction.html#characterbody2d
+- 2D SpriteAnimations:
+  - https://docs.godotengine.org/en/stable/getting_started/first_2d_game/02.player_scene.html#sprite-animation
+  - https://docs.godotengine.org/en/stable/getting_started/first_2d_game/03.coding_the_player.html#choosing-animations
+- Sprites:
+  - https://kenney.nl/assets/pico-8-platformer
+  - https://kenney.nl/assets/pixel-platformer
+  - https://kenney.nl/assets/pixel-line-platformer
+  - https://kenney.nl/assets/platformer-characters
+  - https://kenney.nl/assets/jumper-pack
+  - 
 
 ## Goal 3
 - Area: https://docs.godotengine.org/en/stable/tutorials/physics/physics_introduction.html#area2d
+- Instantiate node / scene: https://docs.godotengine.org/en/stable/tutorials/scripting/nodes_and_scene_instances.html#creating-nodes
 
 ## Goal 4
