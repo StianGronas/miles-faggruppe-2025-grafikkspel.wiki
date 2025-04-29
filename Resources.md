@@ -24,6 +24,9 @@
 * https://kenney.nl/assets
   * Masse gratis 2D og 3D assets (CC0 lisens)
 
+## Music / SFC
+* https://sfxr.me/
+
 ## Andre
 * Oversikt over sider med assets (teksturer, modeller, etc.) - https://gamedevnexus.com/resources/assets/
 * Epic Games Store har gratis assets kvar månad for Unreal Engine, men ein del av assets der er i åpne format som også vil fungere med Godot/three.js
