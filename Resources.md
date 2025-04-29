@@ -24,7 +24,7 @@
 * https://kenney.nl/assets
   * Masse gratis 2D og 3D assets (CC0 lisens)
 
-## Music / SFC
+## Music / SFX
 * https://sfxr.me/
 
 ## Andre
