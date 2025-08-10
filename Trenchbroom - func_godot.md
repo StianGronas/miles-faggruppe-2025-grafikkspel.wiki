@@ -1,4 +1,6 @@
 # Setup
+See this youtube tutorial: https://www.youtube.com/watch?v=_FFYBkMka60&t=1s
+
 1. Download Trenchbroom - https://github.com/TrenchBroom/TrenchBroom/releases/tag/v2025.3
 2. Download func_godot - https://github.com/func-godot/func_godot_plugin **(Code -> Download ZIP)**
 3. Open Godot, create a project, create a 3D scene
